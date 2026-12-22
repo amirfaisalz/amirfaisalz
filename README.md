@@ -1,6 +1,6 @@
-![Amir Faisal Zamzami, Full-Stack Developer](assets/header.svg)
+![Amir Faisal Zamzami, Senior Software Engineer](assets/header.svg)
 
-I'm a passionate **Full-Stack Developer** with a knack for building scalable, user-friendly web applications. I love working across the entire stack, from designing sleek front-end interfaces to crafting robust back-end systems. My goal is to create seamless digital experiences that solve real-world problems—while having a ton of fun in the process!
+I'm a passionate **Senior Software Engineer** with a knack for building scalable, user-friendly web applications. I love working across the entire stack, from designing sleek front-end interfaces to crafting robust back-end systems. My goal is to create seamless digital experiences that solve real-world problems—while having a ton of fun in the process!
 
 ![Profile views](https://komarev.com/ghpvc/?username=amirfaisalz&style=for-the-badge&color=2E3BFF&label=VIEWS)
 
